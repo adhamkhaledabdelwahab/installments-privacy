@@ -1,21 +1,47 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sabbora Privacy Policy</title>
+<meta name="description" content="Privacy policy for Sabbora (على السبورة): English, العربية, Deutsch.">
 <style>
-  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.65;color:#0f172a;background:#fff}
-  h1{color:#1e40af;font-size:1.8rem}
+  :root{--bg:#fff;--fg:#0f172a;--muted:#5b6b82;--brand:#1e40af;--card:#f1f5f9;--line:#dbe3ef;--on-brand:#fff}
+  @media (prefers-color-scheme:dark){:root{--bg:#0b1220;--fg:#e6ebf5;--muted:#9aa8bd;--brand:#8fb0ff;--card:#141d30;--line:#26324a;--on-brand:#0b1220}}
+  *{box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Helvetica Neue",Arial,sans-serif;max-width:720px;margin:0 auto;padding:0 1rem 3rem;line-height:1.7;color:var(--fg);background:var(--bg)}
+  header{position:sticky;top:0;z-index:2;background:var(--bg);padding:.75rem 0;border-bottom:1px solid var(--line);margin-bottom:1rem}
+  .lang{display:flex;gap:4px;padding:4px;background:var(--card);border-radius:12px;border:1px solid var(--line)}
+  .lang button{flex:1;min-height:44px;border:0;border-radius:9px;background:transparent;color:var(--fg);font:inherit;font-weight:600;cursor:pointer}
+  .lang button[aria-pressed="true"]{background:var(--brand);color:var(--on-brand)}
+  .lang button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+  h1{color:var(--brand);font-size:1.8rem;line-height:1.3}
   h2{font-size:1.15rem;margin-top:1.8rem}
-  a{color:#1e40af}
-  .updated{color:#5b6b82}
+  a{color:var(--brand);overflow-wrap:anywhere}
+  .updated{color:var(--muted)}
+  /* only the chosen language is visible; without JS, English shows */
+  article{display:none}
+  html:not([data-lang]) article[lang="en"],
+  html[data-lang="en"] article[lang="en"],
+  html[data-lang="ar"] article[lang="ar"],
+  html[data-lang="de"] article[lang="de"]{display:block}
+  article[lang="ar"]{font-size:1.05rem}
+  @media print{header{display:none}}
 </style>
 </head>
 <body>
+
+<header>
+  <div class="lang" role="group" aria-label="Language / اللغة / Sprache">
+    <button type="button" data-set="en" aria-pressed="true">English</button>
+    <button type="button" data-set="ar" aria-pressed="false" lang="ar">العربية</button>
+    <button type="button" data-set="de" aria-pressed="false" lang="de">Deutsch</button>
+  </div>
+</header>
+
+<article lang="en" dir="ltr" data-title="Sabbora Privacy Policy">
 <h1>Privacy Policy for Sabbora (على السبورة)</h1>
 <p class="updated">Last updated: 29 Nov, 2026</p>
-
 <p>Sabbora ("the app") is developed by Adham Khaled Abdelwahab, contact: <a href="mailto:adhamkhaledali@gmail.com">adhamkhaledali@gmail.com</a>.</p>
 
 <h2>1. Data you enter</h2>
@@ -41,5 +67,87 @@
 
 <h2>8. Contact</h2>
 <p><a href="mailto:adhamkhaledali@gmail.com">adhamkhaledali@gmail.com</a></p>
+</article>
+
+<article lang="ar" dir="rtl" data-title="سياسة الخصوصية لتطبيق على السبورة">
+<h1>سياسة الخصوصية لتطبيق على السبورة (Sabbora)</h1>
+<p class="updated">آخر تحديث: 29 نوفمبر 2026</p>
+<p>تطبيق «على السبورة» («التطبيق») من تطوير آدم خالد عبد الوهاب. للتواصل: <a href="mailto:adhamkhaledali@gmail.com" dir="ltr">adhamkhaledali@gmail.com</a>.</p>
+
+<h2>١. البيانات التي تدخلها</h2>
+<p>أسماء الأصول والأسعار وجداول الأقساط والمدفوعات وأسماء البائعين وأرقام هواتفهم والملاحظات، وكذلك الدخل ومصروفات المنزل التي تضيفها في تبويب الميزانية، كلها تُحفظ على جهازك فقط. نحن لا نجمعها ولا نرفعها ولا نملك أي وصول إليها. تُجدول التذكيرات وتنبيهات الميزانية محليًا على جهازك.</p>
+
+<h2>٢. النسخ الاحتياطي</h2>
+<p>يُنشئ التصدير ملفًا تختار أنت مكان حفظه أو مشاركته، ولا نستلمه نحن. يحتوي الملف على بياناتك، لذا احتفظ به بسرية.</p>
+
+<h2>٣. الإعلانات</h2>
+<p>يعرض التطبيق إعلانات عبر Google AdMob. قد تجمع Google وتستخدم معرّف الإعلانات وعنوان IP (الموقع التقريبي) ومعلومات الجهاز والتطبيق وبيانات التفاعل مع الإعلانات لعرض الإعلانات وقياسها ومنع الاحتيال. في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا يُطلب منك الموافقة، ويمكنك تغيير اختيارك من الإعدادات &gt; الخصوصية وخيارات الإعلانات. على iOS يمكنك السماح بالتتبع أو رفضه من النافذة التي تظهر ومن إعدادات جهازك. ويمكنك إعادة ضبط معرّف الإعلانات أو تقييده من إعدادات جهازك. اطّلع على سياسة Google: <a href="https://policies.google.com/technologies/ads" dir="ltr">https://policies.google.com/technologies/ads</a></p>
+
+<h2>٤. الأذونات</h2>
+<p>الإشعارات: لتذكيرك بالأقساط المستحقة وبمراجعة مصروفاتك الشهرية. الإنترنت: للإعلانات فقط.</p>
+
+<h2>٥. الأطفال</h2>
+<p>التطبيق غير موجّه للأطفال دون سن 18 عامًا.</p>
+
+<h2>٦. حذف البيانات</h2>
+<p>لأن بياناتك تبقى على جهازك، فإن حذف التطبيق أو استخدام الإعدادات &gt; مسح كل البيانات يحذفها.</p>
+
+<h2>٧. التغييرات</h2>
+<p>قد نحدّث هذه السياسة، وسيتغير التاريخ أعلاه عند ذلك.</p>
+
+<h2>٨. التواصل</h2>
+<p><a href="mailto:adhamkhaledali@gmail.com" dir="ltr">adhamkhaledali@gmail.com</a></p>
+</article>
+
+<article lang="de" dir="ltr" data-title="Datenschutzerklärung Sabbora">
+<h1>Datenschutzerklärung für Sabbora (على السبورة)</h1>
+<p class="updated">Zuletzt aktualisiert: 29. November 2026</p>
+<p>Sabbora („die App“) wird von Adham Khaled Abdelwahab entwickelt. Kontakt: <a href="mailto:adhamkhaledali@gmail.com">adhamkhaledali@gmail.com</a>.</p>
+
+<h2>1. Daten, die Sie eingeben</h2>
+<p>Namen von Anschaffungen, Preise, Ratenpläne, Zahlungen, Namen und Telefonnummern von Verkäufern, Notizen sowie die Einnahmen und Haushaltsausgaben, die Sie im Tab „Budget“ erfassen, werden ausschließlich auf Ihrem Gerät gespeichert. Wir erheben, übertragen oder erhalten sie nicht. Erinnerungen und Budget-Hinweise werden lokal auf Ihrem Gerät geplant.</p>
+
+<h2>2. Backups</h2>
+<p>Beim Export entsteht eine Datei, deren Speicher- oder Freigabeort Sie selbst wählen. Wir erhalten sie nicht. Sie enthält Ihre Daten, bewahren Sie sie daher vertraulich auf.</p>
+
+<h2>3. Werbung</h2>
+<p>Die App zeigt Werbung über Google AdMob an. Google kann die Werbe-ID, die IP-Adresse (ungefährer Standort), Geräte- und App-Informationen sowie Daten zur Interaktion mit Anzeigen erheben und verwenden, um Anzeigen auszuspielen, ihre Wirkung zu messen und Betrug zu verhindern. Im EWR, im Vereinigten Königreich und in der Schweiz werden Sie um Ihre Einwilligung gebeten; Ihre Auswahl können Sie unter Einstellungen &gt; Datenschutz und Werbeoptionen ändern. Unter iOS können Sie Tracking in der Systemabfrage und in den Geräteeinstellungen erlauben oder ablehnen. Die Werbe-ID können Sie in den Geräteeinstellungen zurücksetzen oder beschränken. Googles Richtlinie: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></p>
+
+<h2>4. Berechtigungen</h2>
+<p>Mitteilungen: um Sie an fällige Raten und an Ihre monatliche Ausgabenprüfung zu erinnern. Internet: nur für Werbung.</p>
+
+<h2>5. Kinder</h2>
+<p>Die App richtet sich nicht an Kinder unter 18 Jahren.</p>
+
+<h2>6. Löschung der Daten</h2>
+<p>Da Ihre Daten auf Ihrem Gerät bleiben, werden sie durch Deinstallieren der App oder über Einstellungen &gt; Alle Daten löschen entfernt.</p>
+
+<h2>7. Änderungen</h2>
+<p>Wir können diese Erklärung aktualisieren; das oben genannte Datum ändert sich dann.</p>
+
+<h2>8. Kontakt</h2>
+<p><a href="mailto:adhamkhaledali@gmail.com">adhamkhaledali@gmail.com</a></p>
+</article>
+
+<script>
+(function(){
+  var L=['en','ar','de'], root=document.documentElement, btns=document.querySelectorAll('[data-set]');
+  function pick(){
+    var q=(location.search.match(/[?&]lang=(en|ar|de)/)||[])[1]; if(q) return q;
+    var h=location.hash.replace('#',''); if(L.indexOf(h)>-1) return h;
+    try{var s=localStorage.getItem('lang'); if(L.indexOf(s)>-1) return s;}catch(e){}
+    var n=(navigator.language||'en').slice(0,2).toLowerCase(); return L.indexOf(n)>-1?n:'en';
+  }
+  function apply(l,save){
+    var a=document.querySelector('article[lang="'+l+'"]');
+    root.setAttribute('data-lang',l); root.lang=l; root.dir=(l==='ar'?'rtl':'ltr');
+    document.title=a.getAttribute('data-title');
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set')===l?'true':'false');});
+    if(save){try{localStorage.setItem('lang',l);}catch(e){} try{history.replaceState(null,'','#'+l);}catch(e){}}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-set'),true);window.scrollTo({top:0});});});
+  apply(pick(),false);
+})();
+</script>
 </body>
 </html>
